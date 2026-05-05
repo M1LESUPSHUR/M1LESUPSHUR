@@ -2,6 +2,8 @@ Haaaai I'm Arc
 
 I really only made this for ponytown shenanigans so hello if you're here from PT ^_^
 
+I have a lot of people hidden permanently on PT so if someone asks why you're talking to nobody when speaking to me you can assume they fell victim too lul
+
 19 yrs old He/Any
 
 Check out my [GF](https://github.com/gapteethed)
